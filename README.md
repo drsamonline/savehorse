@@ -4,6 +4,12 @@
 
 # savehorse
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="savehorse — Twenty-two small Windows utilities replaced by thirteen modules behind one command line, with one desktop application to follow." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
